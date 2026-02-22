@@ -1,0 +1,29 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;600&display=swap');
+
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Inter", sans-serif;
+  --color-ginger-50: #fdf8f3;
+  --color-ginger-100: #f9ede0;
+  --color-ginger-200: #f2d7bc;
+  --color-ginger-300: #e8b88d;
+  --color-ginger-400: #db8e57;
+  --color-ginger-500: #d16f31;
+  --color-ginger-600: #b85426;
+  --color-ginger-700: #994121;
+  --color-ginger-800: #7b351f;
+  --color-ginger-900: #652e1c;
+}
+
+body {
+  @apply bg-ginger-50 text-ginger-900 font-sans;
+}
+
+.card-shadow {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
